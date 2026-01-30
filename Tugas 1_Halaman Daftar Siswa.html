@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- link css -->
+     <link rel="stylesheet" href="stylec.css"/>
+     <!-- link bootstrap offline css -->
+     <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css"/>
+     <!-- js offline -->
+     <link rel="stylesheet" href="bootstrap-5.3.8-dist/js/bootstrap.min.js"/>
+    <style>
+        .hero {
+            background-image: url("asset/bg-1.jpg");
+            background-size: cover;
+            background-position: center;
+            min-height:70vh;
+        }
+
+        .overlay {
+            background-color: rgba(0, 0, 0, 0.5);
+            min-height: 70vh;
+        }
+    </style>
+</head>
+<body>
+    <div class="hero text-center">
+        <div class="overlay d-flex justify-content-center align-items-center text center">
+        <div class="text-white">
+            <h1 class="display-5 fw-bold">Sistem Manajemen Siswa</h1>
+            <p class="fs-4">Kelola data kehadiran siswa dengan lebih mudah dan efisien.</p>
+            <button class="btn btn-primary btn-lg">Lihat Tabel</button>
+            <button class="btn btn-outline-light btn-lg">Panduan</button>
+        </div>
+      </div>
+    </div>
+    <br>
+    <div class="container mt-5 text-center">
+        <h2><b>Tabel Data Siswa</b></h2>
+        <p>Contoh penggunaan Tabel, Gambar, dan Button Bootstrap</p>
+        <table class="table table-bordered table-striped table-hover">
+            <thead>
+                <tr classs="table-dark">
+                    <th>No</th>
+                    <th>Foto</th>
+                    <th>Nama</th>
+                    <th>Kelas</th>
+                    <th>Status</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td><img src="asset/WhatsApp Image 2026-01-28 at 16.50.47.jpeg" class="rounded-circle d-block mx-auto" alt="Gambar Responsif" width="100vh" height="100vh"></td>
+                    <td>Nazwa</td>
+                    <td>X PPLG 2</td>
+                    <td><span class="badge bg-success">Aktif</span></td>
+                    <td><button class="btn btn-warning">Edit</button></td>
+                    <td><button class="btn btn-danger">Hapus</button></td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td><img src="asset/fto 2.jpeg" class="rounded-circle d-block mx-auto" alt="Gambar Responsif" width="100vh" height="100vh"></td>
+                    <td>Nawa</td>
+                    <td>X PPLG 2</td>
+                    <td><span class="badge bg-warning">Izin</span></td>
+                    <td><button class="btn btn-warning">Edit</button></td>
+                    <td><button class="btn btn-danger">Hapus</button></td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td><img src="asset/fto 3.jpeg" class="rounded-circle d-block mx-auto" alt="Gambar Responsif" width="100vh" height="100vh"></td>
+                    <td>Naswa</td>
+                    <td>X PPLG 2</td>
+                    <td><span class="badge bg-danger">Tidak hadir</span></td>
+                    <td><button class="btn btn-warning">Edit</button></td>
+                    <td><button class="btn btn-danger">Hapus</button></td>
+                </tr>
+
+            </tbody>
+        </table>
+        <button class="btn btn-primary btn-sm">Tambah Data</button>
+        <button class="btn btn-outline-dark btn-sm">Ekspor Excel</button>
+    </div>
+</body>
+</html>
